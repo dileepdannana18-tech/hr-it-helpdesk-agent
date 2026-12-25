@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+data/helpdesk.db
+data/helpdesk.db-journal
+.env
+.DS_Store

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "hr-pto-01",
+    "domain": "HR",
+    "category": "Leave & PTO",
+    "citation": "HR Policy §2.1",
+    "title": "Annual Paid Time Off (PTO) & Leave Policy",
+    "keywords": ["pto", "leave", "vacation", "time off", "paid leave", "annual leave", "carryover", "rollover", "apply leave", "holiday"],
+    "content": "Full-time employees accrue 20 days of paid time off (PTO) per calendar year (1.67 days/month), plus 10 sick days and 12 public holidays. Up to 5 unused PTO days carry over to the next year. Requests of 1–3 days are auto-approved if submitted 48 hours ahead; requests of 4+ consecutive days require manager approval in the HRIS portal.",
+    "voice_summary": "Full-time employees get 20 PTO days per year, 10 sick days, and 12 holidays. Up to 5 unused days roll over. Submit requests in the HRIS portal 48 hours ahead for short leaves, or get manager approval for 4 or more days."
+  },
+  {
+    "id": "hr-sick-02",
+    "domain": "HR",
+    "category": "Leave & PTO",
+    "citation": "HR Policy §2.3",
+    "title": "Sick Leave & Medical Documentation",
+    "keywords": ["sick", "illness", "medical", "doctor", "fever", "unwell", "health leave", "certificate"],
+    "content": "Employees receive 10 paid sick days per year. No medical certificate is required for absences of 1–2 consecutive working days. For 3 or more consecutive sick days, upload a doctor's note in the HRIS portal within 5 business days of returning.",
+    "voice_summary": "You get 10 paid sick days per year. No doctor's note is needed for 1 or 2 days. For 3 or more consecutive days, upload a medical certificate within 5 business days."
+  },
+  {
+    "id": "hr-payroll-03",
+    "domain": "HR",
+    "category": "Payroll & Expenses",
+    "citation": "HR Policy §4.1",
+    "title": "Payroll Schedule & Payslips",
+    "keywords": ["payroll", "salary", "payday", "payslip", "paycheck", "direct deposit", "bank account", "tax", "w2", "form 16"],
+    "content": "Salaries are disbursed on the last business day of each month via direct deposit. Payslips are published 24 hours prior in the HRIS Payroll tab. Changes to bank account details must be submitted before the 20th of the month to take effect for the current pay cycle.",
+    "voice_summary": "Salaries are paid on the last business day of each month. Payslips appear 24 hours earlier in HRIS. Submit bank changes before the 20th to apply for this cycle."
+  },
+  {
+    "id": "hr-expense-04",
+    "domain": "HR",
+    "category": "Payroll & Expenses",
+    "citation": "HR Policy §4.4",
+    "title": "Expense Reimbursement Policy",
+    "keywords": ["expense", "reimburse", "reimbursement", "receipt", "travel", "meal", "claim", "internet stipend", "wfh stipend"],
+    "content": "Business travel, approved client meals, and home-office stipends ($50/month internet) are reimbursable within 30 days of purchase. Upload itemized receipts in the Finance portal under Expenses. Approved claims under $250 reimburse within 5 business days; claims above $250 require VP approval.",
+    "voice_summary": "Submit itemized receipts within 30 days in the Finance portal. Claims under $250 reimburse in 5 business days. You also get a $50 monthly internet stipend."
+  },
+  {
+    "id": "hr-benefits-05",
+    "domain": "HR",
+    "category": "Benefits",
+    "citation": "HR Policy §5.2",
+    "title": "Health Insurance & Dependent Coverage",
+    "keywords": ["insurance", "health", "medical insurance", "dental", "vision", "dependent", "benefits", "enrollment", "spouse"],
+    "content": "Employees are covered by company-sponsored health, dental, and vision insurance starting day one. Dependents (spouse/partner and children) can be added during onboarding, annual open enrollment (November 1–30), or within 30 days of a qualifying life event (marriage, birth, or loss of coverage).",
+    "voice_summary": "Health, dental, and vision coverage starts on day one. You can add dependents during onboarding, November open enrollment, or within 30 days of a qualifying life event."
+  },
+  {
+    "id": "hr-wfh-06",
+    "domain": "HR",
+    "category": "Workplace",
+    "citation": "HR Policy §6.1",
+    "title": "Hybrid & Remote Work Policy",
+    "keywords": ["wfh", "remote", "hybrid", "work from home", "office days", "in office", "flexible"],
+    "content": "Engineering and Product teams follow a hybrid schedule: Tuesday and Thursday in-office, Monday/Wednesday/Friday remote. Fully remote work up to 15 days per quarter is allowed with prior manager notice. Core collaboration hours are 10:00 AM–3:00 PM local team time.",
+    "voice_summary": "We follow a hybrid schedule: Tuesdays and Thursdays in the office, and remote the rest of the week. Core hours are 10 AM to 3 PM."
+  },
+  {
+    "id": "hr-onboarding-07",
+    "domain": "HR",
+    "category": "Onboarding",
+    "citation": "HR Policy §1.2",
+    "title": "New Hire Onboarding Checklist",
+    "keywords": ["onboarding", "new hire", "first day", "orientation", "buddy", "badge", "id card"],
+    "content": "New hires complete I-9/ID verification, tax withholding forms, security awareness training, and direct deposit setup during Week 1. Office access badges are issued at reception on Day 1. Each hire is paired with a team buddy for the first 30 days.",
+    "voice_summary": "During Week 1, complete ID verification, tax forms, security training, and direct deposit setup. Pick up your badge at reception on Day 1."
+  },
+  {
+    "id": "it-vpn-01",
+    "domain": "IT",
+    "category": "Network & Security",
+    "citation": "IT Runbook §3.1",
+    "title": "VPN Connection & Troubleshooting",
+    "keywords": ["vpn", "wireguard", "cisco", "connect", "remote access", "internal", "cannot connect", "timeout", "tunnel"],
+    "content": "1. Open the CompanyVPN client (WireGuard) and select the nearest gateway (us-west, us-east, ap-south). 2. Authenticate with your corporate SSO credentials and approve the MFA push. 3. If it times out, disconnect, clear DNS cache (`ipconfig /flushdns` or `sudo dscacheutil -flushcache`), and retry on a non-captive Wi-Fi network. 4. Persistent errors (Error 403/502) require an IT ticket for certificate renewal.",
+    "voice_summary": "Open the CompanyVPN client, pick the nearest gateway, and approve your SSO MFA prompt. If it times out, flush your DNS cache and reconnect. If you see error 403 or 502, I can open an IT ticket for certificate renewal."
+  },
+  {
+    "id": "it-password-02",
+    "domain": "IT",
+    "category": "Identity & Access",
+    "citation": "IT Runbook §1.1",
+    "title": "Password Reset, Account Lockout & SSO",
+    "keywords": ["password", "reset", "locked", "lockout", "forgot password", "sso", "okta", "login", "cant log in", "sign in"],
+    "content": "Self-service password resets are available at https://sso.company.local/reset (requires registered recovery email or SMS). Accounts automatically lock for 15 minutes after 5 failed attempts. Passwords must be 14+ characters with mixed case, numbers, and a symbol. If you remain locked out after 15 minutes, submit an IT ticket with priority High.",
+    "voice_summary": "You can reset your password at the SSO self-service portal. Lockouts clear automatically after 15 minutes. If you are still locked out, I can create a high-priority IT ticket right now."
+  },
+  {
+    "id": "it-mfa-03",
+    "domain": "IT",
+    "category": "Identity & Access",
+    "citation": "IT Runbook §1.4",
+    "title": "MFA Reset & New Phone Setup",
+    "keywords": ["mfa", "2fa", "authenticator", "otp", "new phone", "two factor", "push notification", "totp"],
+    "content": "If you switched phones or lost access to your Authenticator app, IT must issue a temporary MFA bypass code (valid 24 hours). For security, identity verification with your manager or photo ID is required. I can open an IT ticket immediately to start your MFA reset.",
+    "voice_summary": "To move MFA to a new phone, IT needs to issue a 24-hour temporary bypass code after verifying your identity. Would you like me to create an IT ticket for an MFA reset?"
+  },
+  {
+    "id": "it-laptop-04",
+    "domain": "IT",
+    "category": "Hardware",
+    "citation": "IT Runbook §2.2",
+    "title": "Laptop Replacement, Repair & Hardware Requests",
+    "keywords": ["laptop", "macbook", "hardware", "monitor", "keyboard", "mouse", "broken", "screen", "battery", "slow", "replacement", "upgrade"],
+    "content": "Laptops follow a 3-year refresh cycle. Damaged, malfunctioning, or slow devices (battery health <80%, cracked screen, overheating) qualify for repair or loaner replacement. Standard SLA is 2 business days for loaners and 5 business days for new hardware orders. Accessories (monitors, docks, keyboards) up to $300 require manager approval.",
+    "voice_summary": "Laptops refresh every 3 years. Broken or slow machines qualify for repair or a loaner within 2 business days. I can log a hardware ticket for you."
+  },
+  {
+    "id": "it-wifi-05",
+    "domain": "IT",
+    "category": "Network & Security",
+    "citation": "IT Runbook §3.3",
+    "title": "Office Wi-Fi Setup & Troubleshooting",
+    "keywords": ["wifi", "wi-fi", "internet", "network", "corpnet", "guest wifi", "slow wifi", "disconnecting"],
+    "content": "Connect to `CorpNet-Secure` using your corporate email and SSO password (PEAP/MSCHAPv2). Guests must use `CorpNet-Guest` with a daily lobby code. If Wi-Fi drops repeatedly, forget the network, toggle Wi-Fi off for 10 seconds, and rejoin. Report dead zones by floor/room to IT.",
+    "voice_summary": "Join CorpNet-Secure with your corporate email and SSO password. If it keeps dropping, forget the network and reconnect after 10 seconds."
+  },
+  {
+    "id": "it-software-06",
+    "domain": "IT",
+    "category": "Software & Licenses",
+    "citation": "IT Runbook §4.2",
+    "title": "Software Installation & License Requests",
+    "keywords": ["software", "license", "install", "figma", "cursor", "jetbrains", "slack", "zoom", "adobe", "copilot", "access"],
+    "content": "Pre-approved apps (Slack, Zoom, Chrome, VS Code, Notion) can be installed directly via the Self-Service Portal without a ticket. Paid licenses (Figma, JetBrains, Adobe Creative Cloud, GitHub Copilot) require a license request ticket with manager cost-center approval. Typical turnaround is 1 business day.",
+    "voice_summary": "Free tools like Slack, Zoom, and VS Code are in the Self-Service Portal. Paid licenses like Figma or JetBrains need a ticket with manager approval and usually finish in 1 business day."
+  },
+  {
+    "id": "it-phishing-07",
+    "domain": "IT",
+    "category": "Network & Security",
+    "citation": "IT Runbook §5.1",
+    "title": "Phishing & Suspicious Email Reporting",
+    "keywords": ["phishing", "spam", "suspicious", "hacked", "scam", "malware", "clicked link", "security incident", "compromised"],
+    "content": "CRITICAL: Do NOT forward suspicious emails or click links. Use the 'Report Phish' button in your mail client. If you already clicked a link or entered credentials, disconnect from Wi-Fi immediately, change your SSO password from a clean device, and escalate an URGENT security ticket to IT SecOps (15-minute SLA).",
+    "voice_summary": "Do not click any links or forward the email. If you already clicked a link or entered your password, disconnect from Wi-Fi immediately and let me escalate an urgent security ticket right away."
+  }
+]
